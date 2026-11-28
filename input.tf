@@ -1,6 +1,6 @@
 variable "user" {
   type    = list(string)
-  default = ["maya", "diana", "jenny", "tatam", "michael", ]
+  default = ["maya", "diana", "tatam", "michael", ]
 }
 
 variable "region" {
